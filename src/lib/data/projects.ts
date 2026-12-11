@@ -21,6 +21,8 @@ export interface ProjectLink {
 	label: string;
 	href: string;
 	icon?: "go" | "npm";
+	/** Accessible destination when the visible label is abbreviated. */
+	destination?: string;
 }
 
 export interface Project {
@@ -207,7 +209,8 @@ export const projects: Project[] = [
 		repo: "https://github.com/rwendell/sesame",
 		links: [
 			{
-				label: "pkg.go.dev",
+				label: "pkg",
+				destination: "pkg.go.dev",
 				href: "https://pkg.go.dev/github.com/rwendell/sesame",
 				icon: "go",
 			},
@@ -248,7 +251,8 @@ export const projects: Project[] = [
 		repo: "https://github.com/rwendell/nvim-otn",
 		links: [
 			{
-				label: "pkg.go.dev",
+				label: "pkg",
+				destination: "pkg.go.dev",
 				href: "https://pkg.go.dev/github.com/rwendell/nvim-otn",
 				icon: "go",
 			},

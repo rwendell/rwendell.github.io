@@ -98,7 +98,7 @@
 					href={link.href}
 					target="_blank"
 					rel="noreferrer"
-					aria-label={`${project.name} on ${link.label}`}
+					aria-label={`${project.name} on ${link.destination ?? link.label}`}
 				>
 					{#if link.icon}
 						<BrandIcon name={link.icon} class="size-3.5" />
