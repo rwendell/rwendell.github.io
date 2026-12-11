@@ -72,7 +72,7 @@
 		<div class="mt-auto flex flex-wrap items-center gap-x-5 gap-y-2 pt-6">
 			{#if project.repo}
 				<a
-					class="link-arrow text-sm"
+					class="link-arrow link-underline text-sm"
 					href={project.repo}
 					target="_blank"
 					rel="noreferrer"
