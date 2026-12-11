@@ -17,6 +17,12 @@ export type ProjectCategory =
 	| "Design"
 	| "Systems";
 
+export interface ProjectLink {
+	label: string;
+	href: string;
+	icon?: "go" | "npm";
+}
+
 export interface Project {
 	slug: string;
 	name: string;
@@ -26,7 +32,7 @@ export interface Project {
 	highlights: string[];
 	repo?: string;
 	live?: string;
-	npm?: string;
+	links?: ProjectLink[];
 	org?: string;
 	accent: ProjectAccent;
 	/** Preserves the ranking from ~/.local/share/dossier/career.yml. */
@@ -84,7 +90,13 @@ export const projects: Project[] = [
 			"Ships as a CLI with XDG paths, mode-aware caching, and Puppeteer PDF output.",
 		],
 		repo: "https://github.com/rwendell/dossier",
-		npm: "https://www.npmjs.com/package/@rwendell/dossier",
+		links: [
+			{
+				label: "npm",
+				href: "https://www.npmjs.com/package/@rwendell/dossier",
+				icon: "npm",
+			},
+		],
 		accent: "purple",
 		dossierRank: 1,
 		textOnly: true,
@@ -136,7 +148,13 @@ export const projects: Project[] = [
 			"Published on npm as shadcn-add.",
 		],
 		repo: "https://github.com/rwendell/shadcn-add",
-		npm: "https://www.npmjs.com/package/shadcn-add",
+		links: [
+			{
+				label: "npm",
+				href: "https://www.npmjs.com/package/shadcn-add",
+				icon: "npm",
+			},
+		],
 		accent: "orange",
 		dossierRank: 4,
 		textOnly: true,
@@ -187,6 +205,13 @@ export const projects: Project[] = [
 			"Prebuilt Linux and macOS binaries, plus a post-store hook for chezmoi, yadm, or git.",
 		],
 		repo: "https://github.com/rwendell/sesame",
+		links: [
+			{
+				label: "pkg.go.dev",
+				href: "https://pkg.go.dev/github.com/rwendell/sesame",
+				icon: "go",
+			},
+		],
 		accent: "red",
 		dossierRank: null,
 		textOnly: true,
@@ -221,6 +246,13 @@ export const projects: Project[] = [
 			"One binary with no config file, daemon, or session manager.",
 		],
 		repo: "https://github.com/rwendell/nvim-otn",
+		links: [
+			{
+				label: "pkg.go.dev",
+				href: "https://pkg.go.dev/github.com/rwendell/nvim-otn",
+				icon: "go",
+			},
+		],
 		accent: "yellow",
 		dossierRank: null,
 		textOnly: true,

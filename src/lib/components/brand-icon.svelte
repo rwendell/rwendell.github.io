@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { siGithub, siLinkedin, siNpm, siUpwork } from "simple-icons";
+	import { siGithub, siGo, siLinkedin, siNpm, siUpwork } from "simple-icons";
 
 	interface Props {
-		name: "github" | "linkedin" | "npm" | "upwork";
+		name: "github" | "go" | "linkedin" | "npm" | "upwork";
 		class?: string;
 	}
 
@@ -10,6 +10,7 @@
 
 	const icons = {
 		github: siGithub,
+		go: siGo,
 		linkedin: siLinkedin,
 		npm: siNpm,
 		upwork: siUpwork,

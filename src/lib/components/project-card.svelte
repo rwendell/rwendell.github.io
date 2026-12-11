@@ -92,18 +92,20 @@
 					Live site
 				</a>
 			{/if}
-			{#if project.npm}
+			{#each project.links ?? [] as link (link.href)}
 				<a
 					class="link-arrow link-underline text-sm"
-					href={project.npm}
+					href={link.href}
 					target="_blank"
 					rel="noreferrer"
-					aria-label={`${project.name} on npm`}
+					aria-label={`${project.name} on ${link.label}`}
 				>
-					<BrandIcon name="npm" class="size-3.5" />
-					npm
+					{#if link.icon}
+						<BrandIcon name={link.icon} class="size-3.5" />
+					{/if}
+					{link.label}
 				</a>
-			{/if}
+			{/each}
 		</div>
 	</div>
 </article>

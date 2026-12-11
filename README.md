@@ -40,6 +40,7 @@ aube run preview
 - `aube run projects:candidates` reads the dossier cache and lists public personal repositories that are missing from the portfolio; `--sync` refreshes the cache first.
 - The Projects section's "More on GitHub" button links to the public profile instead of listing low-signal repositories.
 - shadcn-add is published on npm as `shadcn-add` and links to both the package and its GitHub repository.
+- Sesame and nvim-otn link to their `pkg.go.dev` package pages.
 - Tinted Gowall is listed as its own project with its own repository link; the user is its lead developer and maintainer.
 - Project previews are used only where they add context: Meal Planner, Kissa, and SlippiOS. Dossier, shadcn-add, Tinted Gowall, Glance Addons, Agent Addons, Sesame, and nvim-otn are text-only cards.
 - Preview assets live in `static/projects/`:
