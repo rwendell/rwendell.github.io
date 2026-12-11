@@ -81,7 +81,7 @@ export const projects: Project[] = [
 		tech: [
 			"TypeScript",
 			"Node.js",
-			"OpenCode",
+			"LLM APIs",
 			"LLM orchestration",
 			"Puppeteer",
 			"CLI",
