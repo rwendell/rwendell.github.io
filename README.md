@@ -35,12 +35,13 @@ aube run preview
 ## Content
 
 - `src/lib/data/site.ts` owns the profile, skills, and resume metadata.
-- `src/lib/data/projects.ts` owns the project cards. All six projects use the same two-column grid.
+- `src/lib/data/projects.ts` owns the project cards. All ten projects use the same two-column grid, six per page.
 - Project facts came from the dossier career fact bank and public GitHub repositories and organization projects.
+- `aube run projects:candidates` reads the dossier cache and lists public personal repositories that are missing from the portfolio; `--sync` refreshes the cache first.
 - The Projects section's "More on GitHub" button links to the public profile instead of listing low-signal repositories.
 - shadcn-add is published on npm as `shadcn-add` and links to both the package and its GitHub repository.
 - Tinted Gowall is listed as its own project with its own repository link; the user is its lead developer and maintainer.
-- Project previews are used only where they add context: Meal Planner, Kissa, and SlippiOS. Dossier, shadcn-add, and Tinted Gowall are text-only cards.
+- Project previews are used only where they add context: Meal Planner, Kissa, and SlippiOS. Dossier, shadcn-add, Tinted Gowall, Glance Addons, Agent Addons, Sesame, and nvim-otn are text-only cards.
 - Preview assets live in `static/projects/`:
   - `meal-planner/` contains the live cookbook and planner screenshots used in the card carousel.
   - `slippios/` contains the main menu, settings, sign-in, and project mark. The card carousel cycles through all three screens.

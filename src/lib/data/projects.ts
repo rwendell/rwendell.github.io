@@ -6,7 +6,9 @@ export type ProjectAccent =
 	| "pink"
 	| "green"
 	| "yellow"
-	| "red";
+	| "red"
+	| "sky"
+	| "rose";
 
 export type ProjectCategory =
 	| "Frontend"
@@ -88,6 +90,40 @@ export const projects: Project[] = [
 		textOnly: true,
 	},
 	{
+		slug: "glance-addons",
+		name: "Glance Addons",
+		description:
+			"A set of TypeScript plugins and widgets for the Glance dashboard: a plugin manager, theme switching, search, collapsible sections, and more.",
+		category: "Frontend",
+		tech: ["TypeScript", "JavaScript", "CSS", "Glance", "Plugins"],
+		highlights: [
+			"Ships nine browser plugins, including a plugin manager, theme switcher, enhanced search, and collapsible widgets.",
+			"Adds widgets for AniList, Hardcover, Infinite Backlog, and recently updated GitHub repositories.",
+			"Installs with a one-line script on Linux, macOS, and Windows.",
+		],
+		repo: "https://github.com/rwendell/glance-addons",
+		accent: "sky",
+		dossierRank: null,
+		textOnly: true,
+	},
+	{
+		slug: "agent-addons",
+		name: "Agent Addons",
+		description:
+			"Harness-agnostic skills and plugins for coding agents, including cross-machine session search for OpenCode and pi.",
+		category: "Tooling",
+		tech: ["TypeScript", "Node.js", "OpenCode", "pi", "Agent skills"],
+		highlights: [
+			"Session search covers prompts and replies across local and remote machines registered with hc.",
+			"Skills such as auto-rename and background-polling install into any harness's skills directory.",
+			"OpenCode and pi plugins stay independent, with no shared index or daemon.",
+		],
+		repo: "https://github.com/rwendell/agent-addons",
+		accent: "rose",
+		dossierRank: null,
+		textOnly: true,
+	},
+	{
 		slug: "shadcn-add",
 		name: "shadcn-add",
 		description:
@@ -139,6 +175,23 @@ export const projects: Project[] = [
 		dossierRank: 3,
 	},
 	{
+		slug: "sesame",
+		name: "Sesame",
+		description:
+			"An age-encrypted secrets CLI for the shell. Encryption happens in process, so plaintext never touches disk.",
+		category: "Systems",
+		tech: ["Go", "age encryption", "CLI", "Shell completion", "GitHub Actions"],
+		highlights: [
+			"Encrypts and decrypts in process, with a hidden prompt or a piped value.",
+			"Prefix-aware completion for get, store, env, push-gh, and clean.",
+			"Prebuilt Linux and macOS binaries, plus a post-store hook for chezmoi, yadm, or git.",
+		],
+		repo: "https://github.com/rwendell/sesame",
+		accent: "red",
+		dossierRank: null,
+		textOnly: true,
+	},
+	{
 		slug: "tinted-gowall",
 		name: "Tinted Gowall",
 		description:
@@ -152,6 +205,23 @@ export const projects: Project[] = [
 		],
 		repo: "https://github.com/tinted-theming/tinted-gowall",
 		accent: "teal",
+		dossierRank: null,
+		textOnly: true,
+	},
+	{
+		slug: "nvim-otn",
+		name: "nvim-otn",
+		description:
+			"A small Go CLI that opens Neovim on an SSH host, at a file or directory, with an fzf host picker.",
+		category: "Tooling",
+		tech: ["Go", "SSH", "Neovim", "fzf", "CLI"],
+		highlights: [
+			"Opens scp-style host:path arguments, including a line number with --line.",
+			"Reads ~/.ssh/config and follows Include files, skipping wildcard hosts.",
+			"One binary with no config file, daemon, or session manager.",
+		],
+		repo: "https://github.com/rwendell/nvim-otn",
+		accent: "yellow",
 		dossierRank: null,
 		textOnly: true,
 	},

@@ -34,7 +34,7 @@ Use `aube` for package operations. Do not use npm, pnpm, yarn, or bun.
 
 ## Design system
 
-- `src/routes/layout.css` owns the Kissa tokens. Light mode is Latte; `.dark` is Macchiato.
+- `src/routes/layout.css` owns the Kissa tokens. Light mode is Latte; `.dark` is Macchiato. The `sky` and `rose` accents are site-only additions; Kissa's Base16 palette stays at eight colors.
 - Do not add `dark:` overrides for color. Use semantic tokens so both variants stay in sync.
 - Fonts: Instrument Sans for UI, Monaspace Neon for mono accents. The CSS stack includes MonoLisa first for local installations, but MonoLisa is commercial and must not be bundled or redistributed.
 - Icons: use `@lucide/svelte` for interface icons. GitHub, LinkedIn, and Upwork brand marks come from `simple-icons` through `$lib/components/brand-icon.svelte`; do not hand-draw brand paths. `simple-icons` is pinned to 13.x because later releases no longer ship the LinkedIn mark.
@@ -48,11 +48,12 @@ Use `aube` for package operations. Do not use npm, pnpm, yarn, or bun.
 - `src/lib/data/projects.ts`: project order, descriptions, highlights, links, and dossier ranks. Display order is frontend-weighted; preserve the `dossierRank` values when editing.
 - Keep claims traceable. Do not add metrics, employers, dates, or project scope that is not supported by the dossier data, the resume, or a repository.
 - Organization projects should describe the user's contribution, not imply sole authorship.
-- All projects use the same two-column grid. Meal Planner leads the list.
+- All projects use the same two-column grid, paginated six cards at a time. Meal Planner leads the list.
 - Project cards lead with the category, name, and content. Year, role, and taglines were intentionally removed from both the cards and the project data.
-- Every card has a top accent strip. Each project gets its own accent color; do not reuse one across cards.
+- Every card has a top accent strip. Kissa supplies eight accents; the site adds `sky` and `rose`. Never repeat an accent on the same page.
+- `aube run projects:candidates` lists public personal repositories in the dossier cache that are missing from `src/lib/data/projects.ts`; pass `--sync` to refresh the cache first. Add cards by hand, because descriptions and highlights are claims.
 - Tinted Gowall is its own project entry with its own repository link; the user is its lead developer and maintainer. Do not collapse it back into an organization-level Tinted Theming card.
-- Dossier, shadcn-add, and Tinted Gowall are text-only cards. Do not add previews or mockups to them.
+- Dossier, shadcn-add, Tinted Gowall, Glance Addons, Agent Addons, Sesame, and nvim-otn are text-only cards. Do not add previews or mockups to them.
 - SlippiOS uses its project mark at `static/projects/slippios/icon.png` and the real menu screenshot at `static/projects/slippios/menu.png`. The card carousel cycles through the menu, settings, and sign-in screens.
 - The hero is the single about section: portrait, positioning, bio, toolbox, and profile links (GitHub, LinkedIn, Upwork). Use `static/ryan-wendell.jpg` as the portrait. There is no separate About section; career history lives in the resume. Do not add a second bio or experience timeline.
 - Contact holds direct contact options (email and LinkedIn). The footer is copyright only; do not add a second profile or section-link row.

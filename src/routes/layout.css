@@ -25,6 +25,9 @@
 	--kissa-blue: #3468a8;
 	--kissa-purple: #6438a0;
 	--kissa-pink: #943a68;
+	/* Site-only tones beyond Kissa's eight accents. */
+	--kissa-sky: #2f6b8a;
+	--kissa-rose: #a04a5e;
 
 	--background: var(--kissa-bg);
 	--foreground: var(--kissa-fg);
@@ -83,6 +86,8 @@
 	--kissa-blue: #7fa8d4;
 	--kissa-purple: #b094cc;
 	--kissa-pink: #cc88aa;
+	--kissa-sky: #8fc7de;
+	--kissa-rose: #e8a0ae;
 
 	--background: var(--kissa-bg);
 	--foreground: var(--kissa-fg);
@@ -177,6 +182,8 @@
 	--color-kissa-blue: var(--kissa-blue);
 	--color-kissa-purple: var(--kissa-purple);
 	--color-kissa-pink: var(--kissa-pink);
+	--color-kissa-sky: var(--kissa-sky);
+	--color-kissa-rose: var(--kissa-rose);
 
 	--radius-sm: calc(var(--radius) * 0.6);
 	--radius-md: calc(var(--radius) * 0.8);

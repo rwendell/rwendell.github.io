@@ -11,6 +11,8 @@
 		blue: { text: "text-kissa-blue", dot: "bg-kissa-blue" },
 		purple: { text: "text-kissa-purple", dot: "bg-kissa-purple" },
 		pink: { text: "text-kissa-pink", dot: "bg-kissa-pink" },
+		sky: { text: "text-kissa-sky", dot: "bg-kissa-sky" },
+		rose: { text: "text-kissa-rose", dot: "bg-kissa-rose" },
 		green: { text: "text-kissa-green", dot: "bg-kissa-green" },
 		yellow: { text: "text-kissa-yellow", dot: "bg-kissa-yellow" },
 		red: { text: "text-kissa-red", dot: "bg-kissa-red" },
