@@ -78,6 +78,7 @@
 					rel="noreferrer"
 					aria-label={`${project.name} source on GitHub`}
 				>
+					<BrandIcon name="github" class="size-3.5" />
 					Source
 				</a>
 			{/if}
