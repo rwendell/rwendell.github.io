@@ -43,7 +43,7 @@
 				<p
 					class="mt-6 max-w-xl text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg"
 				>
-					a frontend engineer in Chicago. I build interfaces that are
+					a software engineer in Chicago. I build interfaces that are
 					part of the product, not a layer added at the end, and I
 					make sure they work by keyboard as well as mouse. I care
 					about clear types, components with clear boundaries, and
