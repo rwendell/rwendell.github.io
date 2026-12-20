@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rwendell.github.io/sitemap.xml
+Sitemap: https://rwendell.dev/sitemap.xml

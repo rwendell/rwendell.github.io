@@ -2,7 +2,7 @@
 
 Portfolio site for Ryan Wendell, a frontend-focused software engineer in Chicago. The site is fully static, built with SvelteKit, and themed with the Kissa color scheme.
 
-Live at [rwendell.github.io](https://rwendell.github.io).
+Live at [rwendell.dev](https://rwendell.dev).
 
 ## Stack
 

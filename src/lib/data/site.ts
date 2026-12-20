@@ -1,7 +1,7 @@
 export const site = {
 	name: "Ryan Wendell",
 	role: "Frontend Engineer",
-	url: "https://rwendell.github.io",
+	url: "https://rwendell.dev",
 	location: "Chicago, Illinois",
 	email: "ryanjwendell@gmail.com",
 	summary:
